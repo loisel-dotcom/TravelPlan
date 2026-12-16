@@ -1,0 +1,10 @@
+.env*
+!.env.example
+dist/
+node_modules/
+.vercel/
+.firebase/
+*debug.log*
+*serviceAccount*.json
+*adminsdk*.json
+.DS_Store

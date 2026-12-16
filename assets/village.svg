@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs>
+<g id="house"><path fill="#fbe0b1" d="M-150 0h300v140h-300z"/><path stroke="#963c27" stroke-width="16" d="M-136 0v140M-70 0v140M0 0v140M70 0v140M136 0v140M-150 110h300"/><path fill="#253847" d="M-205-20Q-100 0-32-90h64Q100 0 205-20l-38 40h-334z"/><path fill="none" stroke="#56616b" stroke-width="9" d="M-205-20Q-100 0-32-90h64Q100 0 205-20M-50-90H50"/></g>
+</defs>
+<path fill="#fad5ae" d="M0 0h800v520H0z"/><circle cx="522" cy="130" r="80" fill="#fff2ca"/>
+<path fill="#c08f76" d="M0 110l120 38 95-49 223 124 215-72 147-83v390H0z"/>
+<path fill="#805858" d="M0 126l270 105 117-20 201 33 212-89v365H0z"/>
+<g fill="#d05a30"><circle cx="70" cy="229" r="116"/><circle cx="746" cy="251" r="128"/><circle cx="600" cy="285" r="86"/></g>
+<use href="#house" transform="translate(363 258) scale(.83)"/><use href="#house" transform="translate(658 368) scale(1.3)"/><use href="#house" transform="translate(134 365) scale(1.45)"/><use href="#house" transform="translate(376 504) scale(1.4)"/>
+</svg>
